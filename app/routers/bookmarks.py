@@ -1,4 +1,5 @@
 from fastapi import APIRouter, HTTPException, status
+
 from app.schemas.bookmark import BookmarkCreate, BookmarkRead
 
 bookmarks_db: dict[int, dict] = {}
